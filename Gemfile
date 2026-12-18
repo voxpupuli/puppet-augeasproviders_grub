@@ -3,7 +3,8 @@
 
 source ENV['GEM_SOURCE'] || 'https://rubygems.org'
 
-gem 'beaker-lima', github: 'voxpupuli/beaker-lima', branch: 'beaker_lima_2.3_integration'
+gem 'beaker-lima', github: 'voxpupuli/beaker-lima', tag: '1.0.2'
+#gem 'beaker-lima', github: 'voxpupuli/beaker-lima', branch: 'beaker_lima_2.3_integration'
 #gem 'beaker-lima', :path => '/home/betadots/working/voxpupuli/github.com_voxpupuli_beaker-lima'
 
 group :test do
